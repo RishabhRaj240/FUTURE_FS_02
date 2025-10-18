@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Red-Store</title>
+    <link rel="icon" type="image/png" href="assets/img/store.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="header">
+      <div class="container">
+        <div class="navbar">
+          <div class="logo">
+            <a href="index.html">
+              <span class="logo-text">Red Store</span>
+            </a>
+          </div>
+          <nav>
+            <ul id="MenuItems">
+              <li><a href="#">Home</a></li>
+              <li><a href="#">Products</a></li>
+              <li><a href="#">About</a></li>
+              <li><a href="#">Contact</a></li>
+              <li><a href="#">Account</a></li>
+            </ul>
+          </nav>
+          <a href="#"
+            ><img src="assets/img/cart.png" alt="" width="30px" height="30px"
+          /></a>
+          <img
+            src="assets/img/menu.png"
+            alt=""
+            class="menu-icon"
+            onclick="menutoggle()"
+          />
+        </div>
+        <div class="row">
+          <div class="col-2">
+            <div class="hero-content">
+              <span class="hero-badge">🔥 LIMITED TIME OFFER</span>
+              <h1>
+                Be a Soccer <br />
+                <span class="highlight">Champion!</span>
+              </h1>
+              <p>
+                Gear up with premium football equipment that champions trust.
+                <br />From jerseys to boots - everything you need to dominate
+                the field.
+              </p>
+              <div class="hero-stats">
+                <div class="stat">
+                  <span class="stat-number">50K+</span>
+                  <span class="stat-label">Happy Customers</span>
+                </div>
+                <div class="stat">
+                  <span class="stat-number">4.9★</span>
+                  <span class="stat-label">Rating</span>
+                </div>
+                <div class="stat">
+                  <span class="stat-number">24/7</span>
+                  <span class="stat-label">Support</span>
+                </div>
+              </div>
+              <div class="hero-buttons">
+                <a href="#" class="btn btn-primary"> Shop Now &#8594; </a>
+                <a href="#" class="btn btn-secondary"> Watch Demo ▶ </a>
+              </div>
+            </div>
+          </div>
+          <div class="col-2">
+            <div class="hero-image-container">
+              <img
+                src="image1.1.png"
+                alt="Playing Football"
+                class="col__img hero-image"
+              />
+              <div class="floating-elements">
+                <div class="floating-card discount-card">
+                  <span class="discount-text">50% OFF</span>
+                  <span class="discount-sub">Limited Time</span>
+                </div>
+                <div class="floating-card shipping-card">
+                  <i class="fas fa-shipping-fast"></i>
+                  <span>Free Shipping</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Featured categories-->
+    <div class="categories">
+      <div class="small-container">
+        <div class="row">
+          <div class="col-3">
+            <img src="assets/img/photo1.jpg" alt="" />
+          </div>
+          <div class="col-3">
+            <img src="assets/img/photo3.png" alt="" />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Featured products -->
+    <div class="small-container">
+      <h2 class="title">Featured Products</h2>
+      <div class="row">
+        <div class="col-4">
+          <div class="product-card">
+            <div class="product-badges">
+              <span class="badge sale">SALE</span>
+              <span class="badge new">NEW</span>
+            </div>
+            <div class="product-image-container">
+              <img
+                src="assets/img/photo2.jpg"
+                alt="Men's Training Jersey"
+                class="product-image"
+              />
+              <div class="product-overlay">
+                <button class="quick-view-btn">Quick View</button>
+                <button class="add-to-cart-btn">Add to Cart</button>
+              </div>
+            </div>
+            <div class="product-info">
+              <h4>Men's Training Jersey</h4>
+              <div class="rating">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <span class="rating-count">(127)</span>
+              </div>
+              <div class="price-container">
+                <span class="price-old">$25.00</span>
+                <span class="price-current">$18.50</span>
+                <span class="price-save">Save 26%</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-4">
+          <img src="assets/img/photo4.png" alt="" />
+          <h4>Mens's Football Jersey</h4>
+          <div class="rating">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <p>$21.50</p>
+        </div>
+
+        <div class="col-4">
+          <img src="assets/img/photo5.png" alt="" />
+          <h4>Women's Football Jersey</h4>
+          <div class="rating">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <p>$19.00</p>
+        </div>
+
+        <div class="col-4">
+          <img src="assets/img/photo6.png" alt="" />
+          <h4>Women's Football Jersey</h4>
+          <div class="rating">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <p>$18.00</p>
+        </div>
+      </div>
+      <h2 class="title">Latest Products</h2>
+      <div class="row">
+        <div class="col-4">
+          <img src="assets/img/photo7.png" alt="" />
+          <h4>Men's Football Shorts</h4>
+          <div class="rating">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <p>$10.00</p>
+        </div>
+
+        <div class="col-4">
+          <img src="assets/img/photo8.png" alt="" />
+          <h4>Men's Football Shorts</h4>
+          <div class="rating">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <p>$12.00</p>
+        </div>
+
+        <div class="col-4">
+          <img src="assets/img/photo9.png" alt="" />
+          <h4>Women's Football Shorts</h4>
+          <div class="rating">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <p>$14.00</p>
+        </div>
+
+        <div class="col-4">
+          <img src="assets/img/photo10.png" alt="" />
+          <h4>Women's Football Shorts</h4>
+          <div class="rating">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <p>$15.00</p>
+        </div>
+
+        <div class="col-4">
+          <img src="assets/img/photo11.png" alt="" />
+          <h4>Men's Youth Football Boots</h4>
+          <div class="rating">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <p>$45.00</p>
+        </div>
+
+        <div class="col-4">
+          <img src="assets/img/photo12.png" alt="" />
+          <h4>Men's Youth Football Boots</h4>
+          <div class="rating">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <p>$50.00</p>
+        </div>
+
+        <div class="col-4">
+          <img src="assets/img/photo13.png" alt="" />
+          <h4>Women's Football Boots</h4>
+          <div class="rating">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <p>$55.00</p>
+        </div>
+
+        <div class="col-4">
+          <img src="assets/img/photo14.png" alt="" />
+          <h4>Women's Football Boots</h4>
+          <div class="rating">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <p>$60.00</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- offer -->
+    <div class="offer">
+      <div class="offer-header">
+        <h2 class="title">⚡ Flash Sale - Limited Time!</h2>
+        <div class="countdown-timer" id="countdown">
+          <div class="time-unit">
+            <span class="time-number" id="days">00</span>
+            <span class="time-label">Days</span>
+          </div>
+          <div class="time-unit">
+            <span class="time-number" id="hours">00</span>
+            <span class="time-label">Hours</span>
+          </div>
+          <div class="time-unit">
+            <span class="time-number" id="minutes">00</span>
+            <span class="time-label">Minutes</span>
+          </div>
+          <div class="time-unit">
+            <span class="time-number" id="seconds">00</span>
+            <span class="time-label">Seconds</span>
+          </div>
+        </div>
+      </div>
+      <div class="small-container">
+        <div class="row">
+          <div class="col-2">
+            <div class="offer-image-container">
+              <img
+                src="assets/img/ultra-watch2.png"
+                alt="Apple Watch Ultra 2"
+                class="offer-img"
+              />
+              <div class="offer-badge">
+                <span class="discount-percent">60% OFF</span>
+                <span class="offer-text">Flash Sale</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-2">
+            <div class="offer-content">
+              <span class="exclusive-badge">🔥 EXCLUSIVE OFFER</span>
+              <h1>Apple Watch Ultra 2</h1>
+              <div class="offer-price">
+                <span class="old-price">$799</span>
+                <span class="new-price">$319</span>
+                <span class="savings">You Save $480!</span>
+              </div>
+              <p class="offer-description">
+                Apple Watch Ultra 2 is crafted for unparalleled performance. The
+                lightweight titanium case is rugged and corrosion resistant, and
+                it's raised to protect the sapphire crystal from edge impacts.
+              </p>
+              <div class="offer-features">
+                <div class="feature">
+                  <i class="fas fa-check-circle"></i>
+                  <span>Free Worldwide Shipping</span>
+                </div>
+                <div class="feature">
+                  <i class="fas fa-check-circle"></i>
+                  <span>2-Year Warranty</span>
+                </div>
+                <div class="feature">
+                  <i class="fas fa-check-circle"></i>
+                  <span>30-Day Returns</span>
+                </div>
+              </div>
+              <div class="offer-buttons">
+                <a href="#" class="btn btn-primary"
+                  >Buy Now - Save $480! &#8594;</a
+                >
+                <a href="#" class="btn btn-outline">Learn More</a>
+              </div>
+              <div class="trust-indicators">
+                <div class="trust-item">
+                  <i class="fas fa-users"></i>
+                  <span>10,000+ Happy Customers</span>
+                </div>
+                <div class="trust-item">
+                  <i class="fas fa-shield-alt"></i>
+                  <span>Secure Payment</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Testimonial -->
+    <div class="testimonial">
+      <h2 class="title">Reviews</h2>
+      <div class="small-container">
+        <div class="row">
+          <div class="col-3">
+            <i class="fas fa-quote-left"></i>
+            <p>
+              I really liked Women's Football Jersey and Women' Football Shorts.
+              The fitting were very nice and it is very comfortable to wear.
+              Nice purchasing from Red Store.
+            </p>
+            <div class="rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <img src="assets/img/photo21.png" alt="" />
+            <h3>Marta W.</h3>
+          </div>
+
+          <div class="col-3">
+            <i class="fas fa-quote-left"></i>
+            <p>
+              Ordered Apple Watch Ultra 2 coples of weeks ago from Red Store.
+              The product they sells are genuine and authorized from apple.
+              Delivery of the product is also fast.
+            </p>
+            <div class="rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <img src="assets/img/photo22.png" alt="" />
+            <h3>Rula P.</h3>
+          </div>
+
+          <div class="col-3">
+            <i class="fas fa-quote-left"></i>
+            <p>
+              Purchased Women's Football Boots, Women's Football Home Jersey and
+              Women's Football Shorts from Red Store their is quality is very
+              nice and good.
+            </p>
+            <div class="rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <img src="assets/img/photo23.png" alt="" />
+            <h3>Vika Z.</h3>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- brands -->
+    <div class="brands">
+      <div class="small-container">
+        <div class="row">
+          <div class="col-5">
+            <img src="assets/img/photo15.png" alt="" />
+          </div>
+
+          <div class="col-5">
+            <img src="assets/img/photo16.png" alt="" />
+          </div>
+
+          <div class="col-5">
+            <img src="assets/img/photo17.png" alt="" />
+          </div>
+
+          <div class="col-5">
+            <img src="assets/img/photo18.png" alt="" />
+          </div>
+
+          <div class="col-5">
+            <img src="assets/img/photo19.png" alt="" />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+      <div class="container">
+        <div class="row">
+          <div class="footer-col-1">
+            <h3>Download Our App</h3>
+            <p>Download App for Android and ios mobile phone.</p>
+            <div class="app-logo">
+              <img src="assets/img/photo24.png" alt="" />
+              <img src="assets/img/photo25.png" alt="" />
+            </div>
+          </div>
+
+          <div class="footer-col-2">
+            <span class="logo-text footer-logo">Red Store</span>
+            <p>
+              Our Purpose Is To Sustainably Make the Pleasure and Benefits of
+              Sports Accessible to the Many.
+            </p>
+          </div>
+
+          <div class="footer-col-3">
+            <h3>Useful Links</h3>
+            <ul>
+              <li>Coupons</li>
+              <li>Blog Post</li>
+              <li>Return Policy</li>
+              <li>Join Affiliate</li>
+            </ul>
+          </div>
+
+          <div class="footer-col-4">
+            <h3>Follow us</h3>
+            <ul>
+              <li>Facebook</li>
+              <li>Twitter</li>
+              <li>Instagram</li>
+              <li>YouTube</li>
+            </ul>
+          </div>
+        </div>
+        <hr />
+        <p class="copyright">Copyright &copy; 2021 - Red Store</p>
+      </div>
+    </div>
+
+    <!-- js for toggle menu -->
+    <script>
+      var MenuItems = document.getElementById("MenuItems");
+      MenuItems.style.maxHeight = "0px";
+
+      function menutoggle() {
+        if (MenuItems.style.maxHeight == "0px") {
+          MenuItems.style.maxHeight = "300px";
+        } else {
+          MenuItems.style.maxHeight = "0px";
+        }
+      }
+
+      // Close menu when clicking on a link
+      document.querySelectorAll("#MenuItems a").forEach((link) => {
+        link.addEventListener("click", () => {
+          MenuItems.style.maxHeight = "0px";
+        });
+      });
+
+      // Close menu when clicking outside
+      document.addEventListener("click", function (event) {
+        var menu = document.getElementById("MenuItems");
+        var menuIcon = document.querySelector(".menu-icon");
+
+        if (!menu.contains(event.target) && !menuIcon.contains(event.target)) {
+          menu.style.maxHeight = "0px";
+        }
+      });
+
+      // Handle window resize
+      window.addEventListener("resize", function () {
+        if (window.innerWidth > 767) {
+          MenuItems.style.maxHeight = "none";
+        } else {
+          MenuItems.style.maxHeight = "0px";
+        }
+      });
+
+      // Countdown Timer
+      function startCountdown() {
+        const countdownDate = new Date().getTime() + 2 * 24 * 60 * 60 * 1000; // 2 days from now
+
+        const timer = setInterval(function () {
+          const now = new Date().getTime();
+          const distance = countdownDate - now;
+
+          const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+          const hours = Math.floor(
+            (distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60)
+          );
+          const minutes = Math.floor(
+            (distance % (1000 * 60 * 60)) / (1000 * 60)
+          );
+          const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+          document.getElementById("days").innerHTML = days
+            .toString()
+            .padStart(2, "0");
+          document.getElementById("hours").innerHTML = hours
+            .toString()
+            .padStart(2, "0");
+          document.getElementById("minutes").innerHTML = minutes
+            .toString()
+            .padStart(2, "0");
+          document.getElementById("seconds").innerHTML = seconds
+            .toString()
+            .padStart(2, "0");
+
+          if (distance < 0) {
+            clearInterval(timer);
+            document.getElementById("countdown").innerHTML = "EXPIRED";
+          }
+        }, 1000);
+      }
+
+      // Start countdown when page loads
+      window.addEventListener("load", startCountdown);
+
+      // Add smooth scrolling for anchor links
+      document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+        anchor.addEventListener("click", function (e) {
+          e.preventDefault();
+          const target = document.querySelector(this.getAttribute("href"));
+          if (target) {
+            target.scrollIntoView({
+              behavior: "smooth",
+              block: "start",
+            });
+          }
+        });
+      });
+
+      // Add floating animation to hero elements
+      function addFloatingAnimation() {
+        const floatingElements = document.querySelectorAll(".floating-card");
+        floatingElements.forEach((element, index) => {
+          element.style.animationDelay = `${index * 0.5}s`;
+        });
+      }
+
+      window.addEventListener("load", addFloatingAnimation);
+    </script>
+
+    <!--=============== GSAP ===============-->
+    <script src="assets/js/gsap.min.js"></script>
+
+    <!-- js -->
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
